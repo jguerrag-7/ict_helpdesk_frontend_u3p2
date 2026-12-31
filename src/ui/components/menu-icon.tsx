@@ -1,7 +1,8 @@
-import { Circle, House, KeyRound, type LucideIcon, Tag, Users } from "lucide-react";
+import { Circle, House, KeyRound, type LucideIcon, Tag, Ticket, Users } from "lucide-react";
 
 const ICONS: Record<string, LucideIcon> = {
   home: House,
+  ticket: Ticket,
   tag: Tag,
   users: Users,
   key: KeyRound,
